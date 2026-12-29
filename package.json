@@ -15,11 +15,11 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/vision": "6.20.0",
+    "@sanity/vision": "7.1.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sanity": "6.20.0",
-    "styled-components": "6.6.0"
+    "sanity": "7.1.0",
+    "styled-components": "6.7.0"
   },
   "prettier": {
     "semi": false,
@@ -30,9 +30,9 @@
   "packageManager": "pnpm@10.29.3",
   "devDependencies": {
     "@sanity/eslint-config-studio": "7.0.0",
-    "@types/react": "19.3.0",
-    "eslint": "10.13.0",
-    "prettier": "3.9.10",
+    "@types/react": "19.3.4",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
     "typescript": "6.0.3"
   }
 }
